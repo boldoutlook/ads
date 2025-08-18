@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ads.js Demo</title>
+  <link rel="stylesheet" href="../styles/ads.css">
+  <style>body{max-width:900px;margin:0 auto;padding:2rem;font-family:system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;}</style>
+</head>
+<body>
+  <h1>ads.js Demo</h1>
+  <p>Scroll to ~70% of the page to lazy-reveal an ad.</p>
+
+  <h2>Basic Ad Box</h2>
+  <div class="ad-box">
+    <button class="ad-close" aria-label="Close ad">&times;</button>
+    <img src="https://via.placeholder.com/728x90?text=Banner+Ad" alt="Banner">
+    <div class="ad-title">Get 50% Off Hosting!</div>
+    <div class="ad-text">Use code SOLOTRAVEL at checkout. Limited time only!</div>
+  </div>
+
+  <h2>Rotating Ad Slot</h2>
+  <div class="ad-rotate">
+    <div class="ad-box" style="display:block;">
+      <img src="https://via.placeholder.com/728x90?text=Ad+A" alt="Ad A">
+      <div class="ad-title">Product A</div>
+      <div class="ad-text">A great product for travelers.</div>
+    </div>
+    <div class="ad-box" style="display:none;">
+      <img src="https://via.placeholder.com/728x90?text=Ad+B" alt="Ad B">
+      <div class="ad-title">Product B</div>
+      <div class="ad-text">Another helpful tool.</div>
+    </div>
+  </div>
+
+  <div style="height:1000px"></div>
+
+  <h2>Lazy + Slide-in</h2>
+  <div class="ad-box lazy-ad slide-in-right" data-ad-id="promo-hosting-2025">
+    <button class="ad-close" aria-label="Close ad">&times;</button>
+    <img src="https://via.placeholder.com/728x90?text=Lazy+Ad" alt="Ad">
+    <div class="ad-title">🚀 Speed Up Your Site</div>
+    <div class="ad-text">Try blazing-fast hosting built for bloggers.</div>
+  </div>
+
+  <h2>Text Link Ads</h2>
+  <a href="https://example.com" class="text-ad" target="_blank" rel="noopener sponsored">
+    Need better hosting? Get 3 months free at BlogHoster! <span class="sponsored-label">Sponsored</span>
+  </a>
+
+  <p>
+    I’ve been using
+    <a href="https://example.com" class="text-inline-ad" target="_blank" rel="noopener sponsored">BlogHoster</a>
+    and it’s been great.
+  </p>
+
+  <!-- Choose ONE: UMD or Module -->
+  <script src="../dist/ads.js" defer></script>
+  <!-- <script type="module" src="../dist/ads.module.js"></script> -->
+</body>
+</html>

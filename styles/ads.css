@@ -1,0 +1,96 @@
+/* Ad Container */
+.ad-box {
+  position: relative;
+  border: 1px solid #dcdcdc;
+  background: #fff;
+  padding: 1rem;
+  margin: 1rem 0;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.06);
+  max-width: 100%;
+  transition: all 0.3s ease;
+}
+
+/* Image Ad */
+.ad-box img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  margin-bottom: 0.5rem;
+}
+
+/* Text */
+.ad-text { font-size: 1rem; color: #333; line-height: 1.45; }
+.ad-title { font-weight: 700; margin-bottom: 0.25rem; }
+
+/* Close */
+.ad-close {
+  position: absolute;
+  top: 8px;
+  right: 12px;
+  background: #eee;
+  border: none;
+  border-radius: 50%;
+  padding: 4px 8px;
+  font-weight: bold;
+  cursor: pointer;
+  line-height: 1;
+}
+.ad-close:hover { background: #e2e2e2; }
+
+/* Lazy visibility + animation */
+.lazy-ad { opacity: 0; transform: translateY(30px); transition: all 0.6s ease; }
+.lazy-ad.visible { opacity: 1; transform: translateY(0); }
+
+/* Optional slide-in variants */
+.slide-in-right { transform: translateX(50px); }
+.slide-in-right.visible { transform: translateX(0); }
+.slide-in-left { transform: translateX(-50px); }
+.slide-in-left.visible { transform: translateX(0); }
+
+/* Text link ad (block) */
+.text-ad {
+  display: block;
+  background-color: #f5f5f5;
+  padding: 0.75rem 1rem;
+  margin: 1rem 0;
+  border-left: 4px solid #1e40af;
+  border-radius: 6px;
+  font-size: 1rem;
+  color: #333;
+  transition: background 0.3s ease;
+  text-decoration: none;
+}
+.text-ad:hover { background-color: #e9ecef; }
+
+/* Inline text ad */
+a.text-inline-ad {
+  font-weight: 700;
+  color: #1e40af;
+  text-decoration: underline dashed;
+  background-color: rgba(30, 64, 175, 0.06);
+  padding: 0 0.2em;
+  border-radius: 3px;
+  transition: all 0.25s ease;
+}
+a.text-inline-ad:hover {
+  background-color: rgba(30, 64, 175, 0.14);
+  color: #172554;
+}
+
+/* Sponsored label */
+.text-ad .sponsored-label {
+  display: inline-block;
+  background: #fbbf24;
+  color: #000;
+  font-size: 0.75rem;
+  font-weight: bold;
+  padding: 0 6px;
+  border-radius: 3px;
+  margin-left: 0.5rem;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .ad-box { padding: 0.75rem; }
+}
